@@ -1,1 +1,40 @@
-contain 1
+git config --global user.email "suprithl@gmail.com"
+git init
+git add .
+touch filename.txt
+git status
+git commit -m "text"
+git log
+git config --global --unset-all user.name
+git config --global --unset-all user.email
+git branch feature-branch
+git checkout feature-branch
+ls
+cat filename.txt
+git merge feature-branch
+git checkout master
+git merge feature-branch
+git stash
+git stash list
+git stash drop
+git clone
+git fetch origin
+git rebase origin
+git rebase --continue
+git push origin main
+git push origin feature-branch
+git tag v1.0
+echo "text" >> filename.txt
+git log --oneline
+git show v1.0
+git remote add origin
+git push -u origin main
+git push --tags
+git log --oneline Source-branch
+git cherry-pick ^..
+git log --oneline main
+git revert
+git commit --allow-empty --
+author="JohnDoe<john@gmail.com>" -m "commit 1 by johndoe"
+git log --oneline --pretty=format"%h %an %ad %s"
+git log --author="JohnDoe" --since"2025-01-01 00:00:00" --until=""2025-12-31 23:59:59"
